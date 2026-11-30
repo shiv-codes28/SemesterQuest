@@ -1,4 +1,4 @@
-# assignments.py
+#  assignments.py
 from config import data, XP_ASSIGN_PART, XP_ASSIGN_KILL
 from utils import (
     header, get_int, get_text, get_date, hp_bar, deadline_text,
