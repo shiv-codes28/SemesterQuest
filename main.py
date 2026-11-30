@@ -1,4 +1,4 @@
-# main.py
+#main.py
 from datetime import date
 from config import data, load_data, save_data
 from utils import CYAN, YELLOW, GREEN, GREY, RED, RESET, line, pause
