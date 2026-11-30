@@ -1,4 +1,4 @@
-# profile.py
+#profile.py
 from datetime import date, timedelta
 from config import data, TITLES, XP_PER_LEVEL
 from utils import header, GREEN, YELLOW, GREY, RESET
