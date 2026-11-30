@@ -1,4 +1,4 @@
-# exams.py
+#exams.py
 from config import data, XP_STUDY_HOUR, XP_EXAM_KILL, DAMAGE_PER_HOUR
 from utils import (
     header, get_int, get_text, get_date, hp_bar, deadline_text,
