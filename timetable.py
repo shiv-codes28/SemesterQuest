@@ -1,4 +1,4 @@
-# timetable.py
+#timetable.py
 from datetime import date
 from config import data, DAYS, XP_CLASS
 from utils import header, get_int, get_text, get_time, GREEN, YELLOW, GREY, RED, RESET
