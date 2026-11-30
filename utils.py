@@ -1,4 +1,4 @@
-# utils.py - Terminal color formatting and input validation helpers
+#utils.py - Terminal color formatting and input validation helpers
 import os
 import sys
 from datetime import datetime
